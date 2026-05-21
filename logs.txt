@@ -1,0 +1,7 @@
+[2026-05-21T20:25:16.669Z] SERVIDOR INICIADO em http://localhost:3000
+[2026-05-21T20:25:20.741Z] GET / acessado
+[2026-05-21T20:26:50.491Z] LOGIN OK - admin@teste.com (admin)
+[2026-05-21T20:28:11.067Z] LOGIN OK - admin@teste.com (admin)
+[2026-05-21T20:29:15.551Z] TOKEN OK - usuário 1 (admin)
+[2026-05-21T20:29:15.552Z] PROFILE acessado por 1
+[2026-05-21T20:29:48.664Z] ACESSO NEGADO - token ausente
